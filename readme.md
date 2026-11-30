@@ -165,6 +165,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
   
 ### Plugins
 
+* [@assetfeed/editorjs-ai-detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/packages/editorjs) - Marks likely AI-written passages beside the text; saved data and undo history stay untouched
 * [editorjs-drag-drop](https://github.com/kommitters/editorjs-drag-drop) — Drag/Drop feature for Editor.js
 * [editorjs-undo](https://github.com/kommitters/editorjs-undo) — Undo/Redo feature for Editor.js
 * [editorjs-markdown-parser](https://github.com/stejul/editorjs-markdown-parser) - Two plugins which allow you to export/import Markdown file
