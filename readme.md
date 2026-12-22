@@ -137,6 +137,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) — Multi-Column Layout tool, using nested editorJs Instances
 * [editorjs-collapsible-block](https://github.com/sebmeister2077/editorjs-accordion) — Accordion-like block tool that manages collapsing of the next blocks.
 * [speedfreakhorror/editorjs-text-picture](https://github.com/speedfreakhorror/editorjs-text-picture) — Text beside a picture, with the picture on the left or the right
+* [editorjs-columns](https://github.com/lencys/editorjs-columns) — Responsive columns with draggable dividers and an independent editor in each column
 
 ### Inline Tools
 
@@ -160,6 +161,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editor-js-tg-spoiler](https://github.com/izotikov/editor-js-tg-spoiler) - Inline tool for adding spoilers to text fragments for Editor.js, supporting export to telegram.
 * [editorjs-color](https://github.com/vinsurs/editorjs-color) - Color inline Tool, supports custom color palettes, easy to use
 * [speedfreakhorror/editorjs-inline-marks](https://github.com/speedfreakhorror/editorjs-inline-marks) — Underline, strikethrough, superscript, subscript, highlight and inline code tools
+* [editorjs-color-palette](https://github.com/lencys/editorjs-color-palette) — Customizable text color and highlight palettes with live contrast previews
 
 ### Block Tune Tools
 
@@ -177,6 +179,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editorjs-undo](https://github.com/kommitters/editorjs-undo) — Undo/Redo feature for Editor.js
 * [editorjs-markdown-parser](https://github.com/stejul/editorjs-markdown-parser) - Two plugins which allow you to export/import Markdown file
 * [editorjs-multiblock-selection-plugin](https://www.npmjs.com/package/editorjs-multiblock-selection-plugin) - Plugin to extend your inline tools to work in multiblock selection
+* [editorjs-top-toolbar](https://github.com/lencys/editorjs-top-toolbar) — Share a sticky formatting toolbar across editors while keeping each editor’s command history separate
 
 ## Libraries
 
