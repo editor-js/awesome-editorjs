@@ -130,6 +130,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 
 * [editorjs-button](https://github.com/kaaaaaaaaaaai/editorjs-button) — Create a button with a link and text.
 * [speedfreakhorror/editorjs-cta](https://github.com/speedfreakhorror/editorjs-cta) — Call-to-action block: an optional heading above a button
+* [editorjs-plandalf](https://github.com/plandalf/editorjs-plandalf) — Buy button that opens a Plandalf checkout, plus inline checkout and deadline timer blocks.
 
 #### Layout
 
