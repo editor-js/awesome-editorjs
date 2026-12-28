@@ -68,6 +68,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editorjs-color-picker](https://github.com/Matergi/editorjs-color-picker) - Color Picker Tool
 * [@cychann/editorjs-quote](https://github.com/cychann/editorjs-quote) - Improved Quote Block Tool (Includes more quote styles)
 * [@skchawala/editorjs-text-style](https://github.com/skchawala/editorjs-text-style) - inline tool for customizing font size and font family — lightweight, configurable, and easy to use.
+* [speedfreakhorror/editorjs-faq](https://github.com/speedfreakhorror/editorjs-faq) — Question-and-answer block
 
 #### Lists
 
@@ -75,12 +76,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [@editorjs/nested-list](https://github.com/editor-js/nested-list) — Multi-leveled lists
 * [@editorjs/checklist](https://github.com/editor-js/checklist) — checklists for your texts
 * [@calumk/editorjs-nested-checklist](https://github.com/calumk/editorjs-nested-checklist) — Nested Checklists for your texts
+* [speedfreakhorror/editorjs-rich-list](https://github.com/speedfreakhorror/editorjs-rich-list) — List with optional labels and pictures per item and five marker styles (bullet, number, letter, roman, tick)
 
 #### Media & Embed
 
 * [@editorjs/image](https://github.com/editor-js/image) — image block
 * [@editorjs/simple-image](https://github.com/editor-js/simple-image) — add images to article by pasting image URLs. no server-side uploader required
 * [@editorjs/link](https://github.com/editor-js/link) — link with preview
+* [editorjs-unfurlr](https://github.com/smaranje/editorjs-unfurlr) — working LinkTool link previews using the unfurlr API, with an origin-locked browser key (no backend) or a small proxy
 * [@editorjs/attaches](https://github.com/editor-js/attaches) — attach files to your article
 * [@editorjs/embed](https://github.com/editor-js/embed) — pasted patterns handling and inserts iframe with embedded content
 * [simple-image-editorjs](https://github.com/PaulKinlan/simple-image) — fork of the SimpleImage repository. It adds in extra functionality such as a toolbar to add images (rather than just drag and drop) and uses blob URL's to improve memory usage
@@ -98,6 +101,10 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editorjs-drawing-tool](https://github.com/blade47/editorjs-drawing-tool) - Drawing Tool for Editor.js
 * [@cychann/editorjs-group-image](https://github.com/cychann/editorjs-group-image) - Multi-image block with advanced drag-and-drop functionality
 * [editorjs-gifs](https://github.com/jingjunm/editorjs-gif) - Add GIFs to your editorjs setup
+* [editorjs-image-crop-resize](https://github.com/mohdaffann/editorjs-image-crop-resize) - image tool with crop, resize, rotate, and flip (X/Y axis) support powered by Cropper.js
+* [speedfreakhorror/editorjs-picture](https://github.com/speedfreakhorror/editorjs-picture) — Picture block with required alt text, host-provided upload, extra picture sources and per-picture actions
+* [speedfreakhorror/editorjs-gallery](https://github.com/speedfreakhorror/editorjs-gallery) — Several pictures at once, reorder, remove, required alt text
+* [speedfreakhorror/editorjs-video](https://github.com/speedfreakhorror/editorjs-video) — Paste a YouTube or Vimeo link, add a title and a poster; hosts can add providers and an upload
 
 #### Table
 
@@ -122,12 +129,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 #### Button
 
 * [editorjs-button](https://github.com/kaaaaaaaaaaai/editorjs-button) — Create a button with a link and text.
+* [speedfreakhorror/editorjs-cta](https://github.com/speedfreakhorror/editorjs-cta) — Call-to-action block: an optional heading above a button
 
 #### Layout
 
 * [editorjs-layout](https://github.com/hata6502/editorjs-layout) — Layout block tool for Editor.js.
 * [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) — Multi-Column Layout tool, using nested editorJs Instances
 * [editorjs-collapsible-block](https://github.com/sebmeister2077/editorjs-accordion) — Accordion-like block tool that manages collapsing of the next blocks.
+* [speedfreakhorror/editorjs-text-picture](https://github.com/speedfreakhorror/editorjs-text-picture) — Text beside a picture, with the picture on the left or the right
 
 ### Inline Tools
 
@@ -149,6 +158,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editorjs-comment](https://github.com/osain-az/editorjs-comment) - Tool that allows you to add comment to editorjs
 * [editorjs-inline-hotkey](https://github.com/Stuhl/editorjs-inline-hotkey) - Inline Tool that marks text as Hotkey
 * [editor-js-tg-spoiler](https://github.com/izotikov/editor-js-tg-spoiler) - Inline tool for adding spoilers to text fragments for Editor.js, supporting export to telegram.
+* [editorjs-color](https://github.com/vinsurs/editorjs-color) - Color inline Tool, supports custom color palettes, easy to use
+* [speedfreakhorror/editorjs-inline-marks](https://github.com/speedfreakhorror/editorjs-inline-marks) — Underline, strikethrough, superscript, subscript, highlight and inline code tools
 
 ### Block Tune Tools
 
@@ -283,6 +294,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [WebResearcherJS](https://github.com/kvgc/WebResearcherJS-extension) -  Firefox extension which allows users to take notes on webpages
 * [The Work Docs](https://www.theworkdocs.com/) -  AI PDF Reader - allows you to read, write, research long PDF file
 * [OddsRabbit](https://www.oddsrabbit.com/) - Community Platform For Creator - Alternative to Reddit, Patreon, and Substack
+* [PrintCut](https://printcut.app) - Design laser-cut boxes, signs and gifts in the browser; its template pages are written in Editor.js
   
 
 ### Open source projects
