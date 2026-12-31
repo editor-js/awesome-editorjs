@@ -104,6 +104,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list. Feel fr
 * [editorjs-image-crop-resize](https://github.com/mohdaffann/editorjs-image-crop-resize) - image tool with crop, resize, rotate, and flip (X/Y axis) support powered by Cropper.js
 * [speedfreakhorror/editorjs-picture](https://github.com/speedfreakhorror/editorjs-picture) — Picture block with required alt text, host-provided upload, extra picture sources and per-picture actions
 * [speedfreakhorror/editorjs-gallery](https://github.com/speedfreakhorror/editorjs-gallery) — Several pictures at once, reorder, remove, required alt text
+* [editorjs-3d-media](https://www.npmjs.com/package/editorjs-3d-media) — 3D media block for Editor.js
 * [speedfreakhorror/editorjs-video](https://github.com/speedfreakhorror/editorjs-video) — Paste a YouTube or Vimeo link, add a title and a poster; hosts can add providers and an upload
 
 #### Table
